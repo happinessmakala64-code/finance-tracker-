@@ -1,0 +1,31 @@
+{
+  "name": "finance-tracker",
+  "version": "1.0.0",
+  "description": "Pay-to-own finance tracking and management web application for Malawi (MWK). Node.js + Express + JSON storage.",
+  "main": "server.js",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "build": "node --check server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "finance",
+    "malawi",
+    "mwk",
+    "budget",
+    "pay-to-own",
+    "express"
+  ],
+  "license": "UNLICENSED",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cookie-parser": "^1.4.7",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "multer": "^2.2.0"
+  }
+}
